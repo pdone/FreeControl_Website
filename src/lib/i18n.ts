@@ -48,7 +48,7 @@ const zh = {
   features: {
     title: '功能特性',
     subtitle: '把 scrcpy 的能力做成可视化的壳。界面上能改的，最终都落到配置里。',
-    // 13 条能力按「设备 / 参数 / 运行与维护 / 外观与语言」四组排布。条目与 README 一一对应，
+    // 16 条能力按「设备 / 投屏与参数 / 运行与维护 / 外观与语言」四组排布。条目与 README 一一对应，
     // 说明压到一句话：事实不减，只去掉修饰语与重复交代（如"设置页"这类位置提示，看界面即知）。
     // 每组末尾的 evidence 是一条真实技术值（命令、产物名或配置键），以等宽呈现 —— 它承担结构，
     // 不是装饰：卡片去掉之后，靠它把一组条目收束起来。
@@ -60,14 +60,16 @@ const zh = {
           { name: '设备清单', desc: '别名映射序列号或 IP:端口，可增删改，状态实时' },
           { name: '无线配对与发现', desc: '配对码配对一次，随即列出局域网内可无线调试的设备' },
           { name: '连接控制', desc: '单台或全部连接、断开，多台同时投屏' },
+          { name: '显示设置', desc: '设备页顶栏与设备卡的入口可逐项显隐，也能一键全显或全隐' },
         ],
       },
       {
-        title: '参数',
+        title: '投屏与参数',
         evidence: 'scrcpy --video-codec=h265 --max-fps=60 --no-audio',
         items: [
           { name: '参数面板', desc: '六组常用选项对应长选项，每项可看详情，另有自定义参数框' },
           { name: '设备参数', desc: '单台一套参数，优先于全局，可整体启停' },
+          { name: '悬浮控制器', desc: '每个投屏会话一条按键条，按键与吸附位置可自选；Windows 跟随投屏窗口' },
           { name: '命令预览', desc: '底部显示将执行的完整命令，一键复制' },
         ],
       },
@@ -78,6 +80,7 @@ const zh = {
           { name: '运行环境', desc: 'scrcpy 与 adb 按需下载、多通道回退并校验；可换目录、查更新' },
           { name: '应用内更新', desc: '在「关于」里检查并原地替换，可设启动时自动检查' },
           { name: '日志', desc: '逐会话输出持久化，保留 7 / 30 天或永久' },
+          { name: '访问控制', desc: '设置访问密码，闲置、重启或收进托盘后自动锁定，也可立即锁定' },
         ],
       },
       {
@@ -266,14 +269,16 @@ const en: Dict = {
           { name: 'Device list', desc: 'An alias per device mapped to a serial or IP:port, editable, with live status' },
           { name: 'Wireless pairing and discovery', desc: 'Pair once with the on-device code, then list the devices with wireless debugging on' },
           { name: 'Connection control', desc: 'Connect or disconnect one device or all; several can mirror at once' },
+          { name: 'Display settings', desc: 'Show or hide each entry on the Devices toolbar and cards, or toggle all at once' },
         ],
       },
       {
-        title: 'Parameters',
+        title: 'Mirroring and parameters',
         evidence: 'scrcpy --video-codec=h265 --max-fps=60 --no-audio',
         items: [
           { name: 'Parameter panels', desc: 'Six groups of controls mapped to scrcpy long options, each with a detail view, plus a custom-arguments box' },
           { name: 'Device parameters', desc: "A device's own parameter set, taking priority over the global one" },
+          { name: 'Floating controller', desc: 'A configurable key strip per mirror session, with buttons and dock side selectable; docks to the mirror window on Windows' },
           { name: 'Command preview', desc: 'The exact command about to run, shown at the bottom and copyable' },
         ],
       },
@@ -284,6 +289,7 @@ const en: Dict = {
           { name: 'Runtime', desc: 'scrcpy and adb fetched on demand, channels tried in order and checksum-verified; switch directories, check for updates' },
           { name: 'In-app updates', desc: 'Check and replace in place from "About", with an optional startup check' },
           { name: 'Logs', desc: 'Per-session output persisted for 7 days / 30 days / forever' },
+          { name: 'Access control', desc: 'Set an access password to lock after idle, on restart or when sent to the tray, or lock now' },
         ],
       },
       {
