@@ -1,6 +1,6 @@
 {
   "repository": "pdone/FreeControl",
-  "commit": "4ba6433da96214b4ec436a4b1e466ab67abd05a6",
+  "commit": "44e33333285efeab15c82ed5be2efee83b072247",
   "lucideVersion": "0.456.0",
   "files": [
     {
@@ -26,17 +26,17 @@
     {
       "source": "ui-design/launcher-prototype.html",
       "target": "public/preview/launcher-prototype.html",
-      "sha256": "04953cf6030f74d20ca66aec9f2e4616cc445c84f01e12ae9c4cf036b7aa16cf"
+      "sha256": "3f9fe15dead1bcb2ea4702428e642a43553405e4840ad500a1bf19ccdf6977a5"
     },
     {
       "source": "assets/screenshots/dark/devices.png",
       "target": "public/screenshots/dark/devices.png",
-      "sha256": "3fa9e3ebaa5ef7a7374c8fb9b9da65f893615d454dfb59e11fb14d89fb82f40e"
+      "sha256": "3e1d1c25f46834e2bbd900e897796fef935f73a6a5c875ebf96c15dbf26566d7"
     },
     {
       "source": "assets/screenshots/dark/en/devices.png",
       "target": "public/screenshots/dark/en/devices.png",
-      "sha256": "2d3fb8e56e0eac28a220db605fae3a8df19fab037e635e2b5793aa0fbe502596"
+      "sha256": "7ed60625cc0728028f65cdac54ba5bbf7f48c19164a99c3bc74ca7d5495b2e5c"
     },
     {
       "source": "assets/screenshots/light/devices.png",
